@@ -1,0 +1,21 @@
+{
+  "name": "shorter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "start": "turbo run build && docker compose up --build",
+    "migrate": "cd apps/api && pnpm dlx prisma migrate dev",
+    "db:studio": "cd apps/api && pnpm dlx prisma studio"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@11.13.1",
+  "devDependencies": {
+    "turbo": "^2.10.5",
+    "typescript": "^7.0.2"
+  }
+}
